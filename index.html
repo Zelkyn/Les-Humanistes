@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Les Humanistes — L'humain au centre</title>
+  <title>Les Humanistes</title>
   <meta name="description" content="Les Humanistes : un parti de gauche qui replace l'humain, dans sa globalité, au centre de chaque décision.">
-  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,0..100&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -16,10 +16,7 @@
 
   <header class="entete">
     <div class="conteneur entete__barre">
-      <a class="marque" href="index.html" aria-label="Les Humanistes, accueil">
-        <img src="assets/logo.svg" alt="" width="44" height="44">
-        <span class="marque__nom">Les<br><span>Humanistes</span></span>
-      </a>
+      <a class="marque" href="index.html">les humanistes</a>
       <nav class="nav" aria-label="Navigation principale">
         <button class="nav__bouton" type="button" aria-expanded="false" aria-controls="menu">
           <span class="nav__bouton-icone" aria-hidden="true"></span> Menu
@@ -35,102 +32,115 @@
 
   <main id="contenu">
 
-    <!-- Bannière principale -->
     <section class="banniere">
-      <div class="conteneur">
-        <span class="surtitre">Parti politique</span>
-        <h1>L'humain <em>au centre</em> de tout.</h1>
-        <p class="chapo"><span class="a-rediger">[Phrase d'accroche : présentation du parti en une ou deux phrases.]</span></p>
-        <div class="banniere__actions">
-          <a class="bouton bouton--rouge" href="programme.html">Découvrir le programme</a>
-          <a class="bouton bouton--contour" href="valeurs.html">Nos valeurs</a>
+      <div class="conteneur banniere__grille">
+        <div>
+          <span class="etiquette">Parti de gauche</span>
+          <h1>Remettre <span>l'humain</span> au centre de chaque décision.</h1>
+          <p class="chapo"><span class="a-rediger">[Phrase d'accroche : présentation du parti en une ou deux phrases.]</span></p>
+          <div class="banniere__actions">
+            <a class="bouton bouton--rouge" href="programme.html">Découvrir le programme</a>
+            <a class="bouton bouton--doux" href="valeurs.html">Nos valeurs</a>
+          </div>
+        </div>
+        <div class="mosaique">
+          <div class="photo-a-venir">[Photo : des militantes et militants]</div>
+          <div class="photo-a-venir">[Photo : un rassemblement]</div>
+          <div class="photo-a-venir">[Photo : une rencontre de terrain]</div>
         </div>
       </div>
     </section>
 
-    <!-- Bandeau défilant des principes -->
-    <div class="bandeau" aria-hidden="true">
-      <div class="bandeau__piste">
-        <span>L'humain avant le profit</span><span>Égalité</span><span>Solidarité</span><span>Socialisme</span><span>Internationalisme</span>
-        <span>L'humain avant le profit</span><span>Égalité</span><span>Solidarité</span><span>Socialisme</span><span>Internationalisme</span>
-      </div>
-    </div>
-
-    <!-- Qui sommes-nous -->
-    <section class="section">
+    <section class="section section--papier">
       <div class="conteneur deux-colonnes">
+        <div class="photo-a-venir">[Photo ou illustration à venir]</div>
         <div>
-          <span class="surtitre">Qui sommes-nous</span>
-          <h2>Un parti pour toutes et tous.</h2>
+          <span class="etiquette">Qui sommes-nous</span>
+          <h2>Un parti fait par et pour les gens.</h2>
           <p><span class="a-rediger">[Présentation du parti : histoire, raison d'être, ce qui le distingue.]</span></p>
           <p><span class="a-rediger">[Deuxième paragraphe : vision de la société défendue.]</span></p>
-          <a class="bouton bouton--noir" href="valeurs.html">Lire nos valeurs</a>
+          <a class="bouton bouton--doux" href="valeurs.html">Lire nos valeurs</a>
         </div>
-        <div class="visuel-a-venir">[Photo ou illustration à venir]</div>
       </div>
     </section>
 
-    <!-- Piliers -->
-    <section class="section fond-noir">
+    <section class="section">
       <div class="conteneur">
-        <span class="surtitre">Nos piliers</span>
-        <h2>Ce qui guide chaque décision.</h2>
-        <p class="chapo"><span class="a-rediger">[Introduction courte aux grands principes du parti.]</span></p>
-        <div class="grille grille--4" style="margin-top:2.5rem">
-          <article class="carte">
+        <div class="entete-section">
+          <span class="etiquette">Nos piliers</span>
+          <h2>Ce qui guide chacune de nos décisions.</h2>
+          <p class="chapo"><span class="a-rediger">[Introduction courte aux grands principes du parti.]</span></p>
+        </div>
+        <div class="grille">
+          <a class="carte" href="valeurs.html#humain">
             <div class="carte__numero">01</div>
             <h3>L'humain dans sa globalité</h3>
             <p><span class="a-rediger">[Résumé du pilier.]</span></p>
-            <a class="carte__lien" href="valeurs.html#humain">En savoir plus</a>
-          </article>
-          <article class="carte">
+            <span class="carte__lien">En savoir plus</span>
+          </a>
+          <a class="carte" href="valeurs.html#egalite">
             <div class="carte__numero">02</div>
             <h3>Égalité sans distinction</h3>
             <p><span class="a-rediger">[Résumé du pilier.]</span></p>
-            <a class="carte__lien" href="valeurs.html#egalite">En savoir plus</a>
-          </article>
-          <article class="carte">
+            <span class="carte__lien">En savoir plus</span>
+          </a>
+          <a class="carte" href="valeurs.html#socialisme">
             <div class="carte__numero">03</div>
             <h3>Socialisme</h3>
             <p><span class="a-rediger">[Résumé du pilier.]</span></p>
-            <a class="carte__lien" href="valeurs.html#socialisme">En savoir plus</a>
-          </article>
-          <article class="carte">
+            <span class="carte__lien">En savoir plus</span>
+          </a>
+          <a class="carte" href="valeurs.html#internationalisme">
             <div class="carte__numero">04</div>
             <h3>Internationalisme</h3>
             <p><span class="a-rediger">[Résumé du pilier.]</span></p>
-            <a class="carte__lien" href="valeurs.html#internationalisme">En savoir plus</a>
-          </article>
+            <span class="carte__lien">En savoir plus</span>
+          </a>
         </div>
       </div>
     </section>
 
-    <!-- Aperçu du programme -->
-    <section class="section fond-gris">
+    <!-- Espace républicain : volontairement séparé de l'identité du parti -->
+    <section class="section section--bleu republique" aria-labelledby="titre-republique">
       <div class="conteneur">
-        <span class="surtitre">Programme</span>
-        <h2>Nos propositions par thème.</h2>
-        <p class="chapo"><span class="a-rediger">[Phrase de présentation du programme.]</span></p>
-        <div class="grille" style="margin-top:2rem">
-          <a class="carte" href="programme.html#sante" style="text-decoration:none">
-            <h3>Santé</h3><p><span class="a-rediger">[Accroche du thème.]</span></p><span class="carte__lien">Voir</span>
+        <div class="tricolore tricolore--court" aria-hidden="true"></div>
+        <h2 id="titre-republique" class="devise"><span>Liberté</span><span>Égalité</span><span>Fraternité</span></h2>
+        <p class="chapo"><span class="a-rediger">[Texte : notre attachement à la France et aux valeurs de la République.]</span></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="conteneur">
+        <div class="entete-section">
+          <span class="etiquette">Programme</span>
+          <h2>Nos propositions, thème par thème.</h2>
+          <p class="chapo"><span class="a-rediger">[Phrase de présentation du programme.]</span></p>
+        </div>
+        <div class="grille">
+          <a class="carte" href="programme.html#sante">
+            <h3>Santé</h3>
+            <p><span class="a-rediger">[Accroche du thème.]</span></p>
+            <span class="carte__lien">Voir les propositions</span>
           </a>
-          <a class="carte" href="programme.html#travail" style="text-decoration:none">
-            <h3>Travail</h3><p><span class="a-rediger">[Accroche du thème.]</span></p><span class="carte__lien">Voir</span>
+          <a class="carte" href="programme.html#travail">
+            <h3>Travail et salaires</h3>
+            <p><span class="a-rediger">[Accroche du thème.]</span></p>
+            <span class="carte__lien">Voir les propositions</span>
           </a>
-          <a class="carte" href="programme.html#education" style="text-decoration:none">
-            <h3>Éducation</h3><p><span class="a-rediger">[Accroche du thème.]</span></p><span class="carte__lien">Voir</span>
+          <a class="carte" href="programme.html#education">
+            <h3>Éducation</h3>
+            <p><span class="a-rediger">[Accroche du thème.]</span></p>
+            <span class="carte__lien">Voir les propositions</span>
           </a>
         </div>
         <p style="margin-top:2rem"><a class="bouton bouton--rouge" href="programme.html">Tout le programme</a></p>
       </div>
     </section>
 
-    <!-- Appel final -->
-    <section class="section fond-rouge">
+    <section class="section section--rouge">
       <div class="conteneur appel">
-        <h2>Remettons l'humain au cœur de la politique.</h2>
-        <a class="bouton bouton--noir" href="programme.html">Lire le programme</a>
+        <h2><span class="a-rediger">[Phrase d'appel à découvrir le projet.]</span></h2>
+        <a class="bouton bouton--clair" href="programme.html">Lire le programme</a>
       </div>
     </section>
 
@@ -140,11 +150,8 @@
     <div class="conteneur">
       <div class="pied__grille">
         <div>
-          <a class="marque" href="index.html">
-            <img src="assets/logo.svg" alt="" width="44" height="44">
-            <span class="marque__nom">Les<br><span>Humanistes</span></span>
-          </a>
-          <p style="margin-top:1rem">L'humain, dans sa globalité, au centre de chaque décision.</p>
+          <a class="marque" href="index.html">les humanistes</a>
+          <p style="margin-top:0.9rem">L'humain, dans sa globalité, au centre de chaque décision.</p>
         </div>
         <div>
           <h3>Le parti</h3>

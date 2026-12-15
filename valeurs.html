@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Nos valeurs — Les Humanistes</title>
+  <title>Nos valeurs · Les Humanistes</title>
   <meta name="description" content="Les valeurs des Humanistes : l'humain dans sa globalité, l'égalité sans distinction, le socialisme et l'internationalisme.">
-  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,0..100&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -16,10 +16,7 @@
 
   <header class="entete">
     <div class="conteneur entete__barre">
-      <a class="marque" href="index.html" aria-label="Les Humanistes, accueil">
-        <img src="assets/logo.svg" alt="" width="44" height="44">
-        <span class="marque__nom">Les<br><span>Humanistes</span></span>
-      </a>
+      <a class="marque" href="index.html">les humanistes</a>
       <nav class="nav" aria-label="Navigation principale">
         <button class="nav__bouton" type="button" aria-expanded="false" aria-controls="menu">
           <span class="nav__bouton-icone" aria-hidden="true"></span> Menu
@@ -43,82 +40,81 @@
       </div>
     </section>
 
-    <!-- Liste des valeurs -->
     <section class="section">
-      <div class="conteneur">
-
+      <div class="conteneur valeurs">
         <article class="valeur" id="humain">
-          <div class="valeur__numero">01</div>
-          <h2>L'humain dans sa globalité</h2>
+          <div>
+            <div class="carte__numero">01</div>
+            <h2>L'humain dans sa globalité</h2>
+          </div>
           <div>
             <p><span class="a-rediger">[Explication de la valeur.]</span></p>
             <p><span class="a-rediger">[Ce que cela change concrètement dans les décisions du parti.]</span></p>
           </div>
         </article>
-
         <article class="valeur" id="egalite">
-          <div class="valeur__numero">02</div>
-          <h2>Égalité sans distinction</h2>
+          <div>
+            <div class="carte__numero">02</div>
+            <h2>Égalité sans distinction</h2>
+          </div>
           <div>
             <p><span class="a-rediger">[Explication de la valeur.]</span></p>
             <p><span class="a-rediger">[Ce que cela change concrètement dans les décisions du parti.]</span></p>
           </div>
         </article>
-
         <article class="valeur" id="socialisme">
-          <div class="valeur__numero">03</div>
-          <h2>Socialisme</h2>
+          <div>
+            <div class="carte__numero">03</div>
+            <h2>Socialisme</h2>
+          </div>
           <div>
             <p><span class="a-rediger">[Explication de la valeur.]</span></p>
             <p><span class="a-rediger">[Ce que cela change concrètement dans les décisions du parti.]</span></p>
           </div>
         </article>
-
         <article class="valeur" id="internationalisme">
-          <div class="valeur__numero">04</div>
-          <h2>Internationalisme</h2>
+          <div>
+            <div class="carte__numero">04</div>
+            <h2>Internationalisme</h2>
+          </div>
           <div>
             <p><span class="a-rediger">[Explication de la valeur.]</span></p>
             <p><span class="a-rediger">[Ce que cela change concrètement dans les décisions du parti.]</span></p>
           </div>
         </article>
-
       </div>
     </section>
 
-    <!-- Ce qui ne guide pas nos décisions -->
-    <section class="section fond-noir">
-      <div class="conteneur deux-colonnes">
+    <section class="section section--papier">
+      <div class="conteneur deux-colonnes" style="align-items:start">
         <div>
-          <span class="surtitre">Notre engagement</span>
+          <span class="etiquette">Notre engagement</span>
           <h2>Ce qui ne guidera jamais nos décisions.</h2>
           <p><span class="a-rediger">[Texte sur le refus de privilégier les intérêts économiques, la renommée ou le pouvoir.]</span></p>
-          <ul class="non-criteres" aria-label="Intérêts que nous refusons de privilégier">
-            <li>Intérêts économiques</li>
-            <li>Renommée</li>
-            <li>Pouvoir</li>
-          </ul>
+          <ul class="pastilles pastilles--barrees" aria-label="Intérêts que nous refusons de privilégier"><li>Intérêts économiques</li><li>Renommée</li><li>Pouvoir</li></ul>
         </div>
         <div>
-          <span class="surtitre">Sans distinction</span>
+          <span class="etiquette">Sans distinction</span>
           <h2>Chaque personne compte autant.</h2>
           <p><span class="a-rediger">[Texte sur l'égalité de traitement de chaque personne.]</span></p>
-          <ul class="non-criteres" aria-label="Critères qui n'entrent jamais en compte">
-            <li>Origine</li>
-            <li>Ethnie</li>
-            <li>Couleur de peau</li>
-            <li>Genre</li>
-            <li>Religion</li>
-            <li>Couleur politique</li>
-          </ul>
+          <ul class="pastilles pastilles--barrees" aria-label="Critères qui n'entrent jamais en compte"><li>Origine</li><li>Ethnie</li><li>Couleur de peau</li><li>Genre</li><li>Religion</li><li>Couleur politique</li></ul>
         </div>
       </div>
     </section>
 
-    <section class="section fond-rouge">
+    <!-- Espace républicain : volontairement séparé de l'identité du parti -->
+    <section class="section section--bleu republique" aria-labelledby="titre-republique">
+      <div class="conteneur">
+        <div class="tricolore tricolore--court" aria-hidden="true"></div>
+        <h2 id="titre-republique" class="devise"><span>Liberté</span><span>Égalité</span><span>Fraternité</span></h2>
+        <p class="chapo"><span class="a-rediger">[Texte : la place de la République et de la France dans notre projet.]</span></p>
+      </div>
+    </section>
+
+    <section class="section section--rouge">
       <div class="conteneur appel">
         <h2>Nos valeurs se traduisent en propositions.</h2>
-        <a class="bouton bouton--noir" href="programme.html">Voir le programme</a>
+        <a class="bouton bouton--clair" href="programme.html">Voir le programme</a>
       </div>
     </section>
 
@@ -128,11 +124,8 @@
     <div class="conteneur">
       <div class="pied__grille">
         <div>
-          <a class="marque" href="index.html">
-            <img src="assets/logo.svg" alt="" width="44" height="44">
-            <span class="marque__nom">Les<br><span>Humanistes</span></span>
-          </a>
-          <p style="margin-top:1rem">L'humain, dans sa globalité, au centre de chaque décision.</p>
+          <a class="marque" href="index.html">les humanistes</a>
+          <p style="margin-top:0.9rem">L'humain, dans sa globalité, au centre de chaque décision.</p>
         </div>
         <div>
           <h3>Le parti</h3>
