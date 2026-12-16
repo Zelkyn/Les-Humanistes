@@ -11,8 +11,7 @@ propositions.html  Propositions : thèmes dépliables, filtres et recherche
 css/style.css    Styles (grenat, rose, violet, noir)
 js/main.js       Menu mobile, accordéons, filtres et recherche des propositions
 assets/logo-original.png  Logo fourni (fond crème)
-assets/logo-sombre.png    Logo sur fond transparent, teinte foncée (en-tête)
-assets/logo-clair.png     Logo sur fond transparent, teinte claire (pied de page)
+assets/logo-clair.png     Logo sur fond transparent, teinte claire (en-tête, pied de page)
 assets/favicon-*.png      Icônes d'onglet générées à partir du logo
 ```
 
