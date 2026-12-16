@@ -8,7 +8,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,0..100&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -32,7 +32,7 @@
 
   <main id="contenu">
 
-    <section class="entete-page">
+    <section class="entete-page sombre">
       <div class="conteneur">
         <nav class="fil-ariane" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> / Programme</nav>
         <h1>Le programme</h1>
@@ -48,22 +48,23 @@
             <input id="champ-recherche" type="search" placeholder="Rechercher une proposition…" autocomplete="off">
           </div>
           <div class="filtres" role="group" aria-label="Filtrer par thème">
-          <button class="filtre" type="button" data-filtre="tous" aria-pressed="true">Tous les thèmes</button>
-          <button class="filtre" type="button" data-filtre="sante" aria-pressed="false">Santé</button>
-          <button class="filtre" type="button" data-filtre="travail" aria-pressed="false">Travail et salaires</button>
-          <button class="filtre" type="button" data-filtre="education" aria-pressed="false">Éducation</button>
-          <button class="filtre" type="button" data-filtre="logement" aria-pressed="false">Logement</button>
-          <button class="filtre" type="button" data-filtre="ecologie" aria-pressed="false">Écologie</button>
-          <button class="filtre" type="button" data-filtre="services-publics" aria-pressed="false">Services publics</button>
-          <button class="filtre" type="button" data-filtre="democratie" aria-pressed="false">Démocratie</button>
-          <button class="filtre" type="button" data-filtre="international" aria-pressed="false">International</button>
+            <button class="filtre" type="button" data-filtre="tous" aria-pressed="true">Tous</button>
+            <button class="filtre" type="button" data-filtre="sante" aria-pressed="false">Santé</button>
+            <button class="filtre" type="button" data-filtre="travail" aria-pressed="false">Travail et salaires</button>
+            <button class="filtre" type="button" data-filtre="education" aria-pressed="false">Éducation</button>
+            <button class="filtre" type="button" data-filtre="logement" aria-pressed="false">Logement</button>
+            <button class="filtre" type="button" data-filtre="ecologie" aria-pressed="false">Écologie</button>
+            <button class="filtre" type="button" data-filtre="services-publics" aria-pressed="false">Services publics</button>
+            <button class="filtre" type="button" data-filtre="democratie" aria-pressed="false">Démocratie</button>
+            <button class="filtre" type="button" data-filtre="international" aria-pressed="false">International</button>
           </div>
         </div>
         <div class="themes">
           <section class="theme" id="sante" data-theme="sante">
             <h2 class="theme__titre-h">
               <button class="theme__entete" type="button" aria-expanded="false" aria-controls="corps-sante">
-                <span>Santé<span class="theme__meta">3 propositions</span></span>
+                <span class="theme__num">01</span>
+                <span><span class="theme__nom">Santé</span><span class="theme__meta">3 propositions</span></span>
                 <span class="theme__plus" aria-hidden="true"></span>
               </button>
             </h2>
@@ -79,7 +80,8 @@
           <section class="theme" id="travail" data-theme="travail">
             <h2 class="theme__titre-h">
               <button class="theme__entete" type="button" aria-expanded="false" aria-controls="corps-travail">
-                <span>Travail et salaires<span class="theme__meta">3 propositions</span></span>
+                <span class="theme__num">02</span>
+                <span><span class="theme__nom">Travail et salaires</span><span class="theme__meta">3 propositions</span></span>
                 <span class="theme__plus" aria-hidden="true"></span>
               </button>
             </h2>
@@ -95,7 +97,8 @@
           <section class="theme" id="education" data-theme="education">
             <h2 class="theme__titre-h">
               <button class="theme__entete" type="button" aria-expanded="false" aria-controls="corps-education">
-                <span>Éducation<span class="theme__meta">3 propositions</span></span>
+                <span class="theme__num">03</span>
+                <span><span class="theme__nom">Éducation</span><span class="theme__meta">3 propositions</span></span>
                 <span class="theme__plus" aria-hidden="true"></span>
               </button>
             </h2>
@@ -111,7 +114,8 @@
           <section class="theme" id="logement" data-theme="logement">
             <h2 class="theme__titre-h">
               <button class="theme__entete" type="button" aria-expanded="false" aria-controls="corps-logement">
-                <span>Logement<span class="theme__meta">3 propositions</span></span>
+                <span class="theme__num">04</span>
+                <span><span class="theme__nom">Logement</span><span class="theme__meta">3 propositions</span></span>
                 <span class="theme__plus" aria-hidden="true"></span>
               </button>
             </h2>
@@ -127,7 +131,8 @@
           <section class="theme" id="ecologie" data-theme="ecologie">
             <h2 class="theme__titre-h">
               <button class="theme__entete" type="button" aria-expanded="false" aria-controls="corps-ecologie">
-                <span>Écologie<span class="theme__meta">3 propositions</span></span>
+                <span class="theme__num">05</span>
+                <span><span class="theme__nom">Écologie</span><span class="theme__meta">3 propositions</span></span>
                 <span class="theme__plus" aria-hidden="true"></span>
               </button>
             </h2>
@@ -143,7 +148,8 @@
           <section class="theme" id="services-publics" data-theme="services-publics">
             <h2 class="theme__titre-h">
               <button class="theme__entete" type="button" aria-expanded="false" aria-controls="corps-services-publics">
-                <span>Services publics<span class="theme__meta">3 propositions</span></span>
+                <span class="theme__num">06</span>
+                <span><span class="theme__nom">Services publics</span><span class="theme__meta">3 propositions</span></span>
                 <span class="theme__plus" aria-hidden="true"></span>
               </button>
             </h2>
@@ -159,7 +165,8 @@
           <section class="theme" id="democratie" data-theme="democratie">
             <h2 class="theme__titre-h">
               <button class="theme__entete" type="button" aria-expanded="false" aria-controls="corps-democratie">
-                <span>Démocratie<span class="theme__meta">3 propositions</span></span>
+                <span class="theme__num">07</span>
+                <span><span class="theme__nom">Démocratie</span><span class="theme__meta">3 propositions</span></span>
                 <span class="theme__plus" aria-hidden="true"></span>
               </button>
             </h2>
@@ -175,7 +182,8 @@
           <section class="theme" id="international" data-theme="international">
             <h2 class="theme__titre-h">
               <button class="theme__entete" type="button" aria-expanded="false" aria-controls="corps-international">
-                <span>International<span class="theme__meta">3 propositions</span></span>
+                <span class="theme__num">08</span>
+                <span><span class="theme__nom">International</span><span class="theme__meta">3 propositions</span></span>
                 <span class="theme__plus" aria-hidden="true"></span>
               </button>
             </h2>
@@ -193,10 +201,10 @@
       </div>
     </section>
 
-    <section class="section section--papier">
+    <section class="section sombre sombre--grenat">
       <div class="conteneur appel">
         <h2>Des propositions guidées par nos valeurs.</h2>
-        <a class="bouton bouton--rouge" href="valeurs.html">Relire nos valeurs</a>
+        <a class="bouton bouton--rose" href="valeurs.html">Relire nos valeurs</a>
       </div>
     </section>
 
@@ -207,7 +215,7 @@
       <div class="pied__grille">
         <div>
           <a class="marque" href="index.html">les humanistes</a>
-          <p style="margin-top:0.9rem">L'humain, dans sa globalité, au centre de chaque décision.</p>
+          <p style="margin-top:1rem">Gauche socialiste et internationaliste.</p>
         </div>
         <div>
           <h3>Le parti</h3>
