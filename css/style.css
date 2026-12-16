@@ -559,7 +559,7 @@ p { margin: 0 0 1em; }
 .valeurs-accueil__phrase {
   font-size: clamp(2.2rem, 5.6vw, 4.6rem);
   max-width: 18ch;
-  line-height: 1.14;
+  line-height: 1.24;
   margin-bottom: clamp(2rem, 4vw, 3rem);
 }
 .valeurs-accueil__phrase em { font-style: normal; color: var(--rouge-titre); }
@@ -589,3 +589,35 @@ p { margin: 0 0 1em; }
 .trio__carte p { margin: 0; color: var(--encre-douce); }
 .trio__lien { margin-top: auto; font: 600 1rem var(--police-ui); color: var(--rouge-titre); }
 .trio__lien::after { content: " →"; }
+
+/* ---------- Enchaînement des couleurs de l'accueil ----------
+   Qui sommes-nous (rose pâle) → Nos valeurs (rose vif)
+   → Programme (violet prune qui s'assombrit) → République (noir) */
+
+:root {
+  --rose-vif: #e0508a;
+  --rose-vif-fonce: #bf377c;
+  --prune: #852b70;
+  --prune-fonce: #2e1530;
+}
+
+.section--valeurs {
+  background: linear-gradient(180deg, var(--rose-vif) 0%, var(--rose-vif-fonce) 100%);
+  color: var(--encre);
+}
+.section--valeurs .etiquette { color: var(--noir); }
+.section--valeurs .valeurs-accueil__phrase { color: var(--noir); }
+.section--valeurs .trio__carte { border-color: transparent; border-top-color: var(--rouge-titre); }
+.section--valeurs .trio__carte:hover { box-shadow: 0 16px 34px rgba(46, 21, 48, 0.28); }
+
+.section--programme {
+  background: linear-gradient(180deg, var(--prune) 0%, var(--prune-fonce) 100%);
+  color: #f4e6ee;
+}
+.section--programme .tuiles {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+.section--programme .tuile { background: rgba(20, 13, 18, 0.32); }
+.section--programme .tuile:hover { background: rgba(20, 13, 18, 0.5); }
+.section--programme .tuile p { color: #e3cfdb; }
