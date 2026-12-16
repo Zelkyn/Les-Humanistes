@@ -5,11 +5,11 @@ Site statique (HTML, CSS, JavaScript sans dépendance) du parti **Les Humanistes
 ## Structure
 
 ```
-index.html       Accueil : bannière, piliers, aperçu du programme
-valeurs.html     Nos valeurs : les quatre piliers et les engagements
-programme.html   Programme : thèmes dépliables, filtres et recherche
+index.html       Accueil : écran d'ouverture, qui sommes-nous, valeurs, aperçu des propositions
+valeurs.html     Nos valeurs : Liberté, Égalité, Solidarité et les engagements
+propositions.html  Propositions : thèmes dépliables, filtres et recherche
 css/style.css    Styles (grenat, rose, violet, noir)
-js/main.js       Menu mobile, accordéons, filtres et recherche du programme
+js/main.js       Menu mobile, accordéons, filtres et recherche des propositions
 assets/logo-original.png  Logo fourni (fond crème)
 assets/logo-clair.png     Logo sur fond transparent, teinte claire (en-tête, pied de page)
 assets/favicon-*.png      Icônes d'onglet générées à partir du logo
@@ -35,8 +35,8 @@ Les textes à écrire sont repérés par la classe `a-rediger` (texte entre croc
 souligné en pointillés rouges). Remplacez le texte puis retirez la balise
 `<span class="a-rediger">` qui l'entoure.
 
-Pour ajouter un thème au programme, dupliquez un bloc `<section class="theme">`
-dans `programme.html`, changez son `id` et son `data-theme`, puis ajoutez le
+Pour ajouter un thème aux propositions, dupliquez un bloc `<section class="theme">`
+dans `propositions.html`, changez son `id` et son `data-theme`, puis ajoutez le
 bouton de filtre correspondant (`data-filtre`).
 
 ## Aperçu local
