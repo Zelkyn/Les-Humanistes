@@ -636,26 +636,11 @@ p { margin: 0 0 1em; }
 /* Cartes Liberté, Égalité, Solidarité : rose pâle */
 .section--valeurs .trio__carte { background: var(--rose-pale); }
 
-/* ---------- En-tête sur fond blanc cassé ---------- */
 
-.entete {
-  background: var(--blanc-casse);
-  color: var(--encre);
-  border-bottom: 1px solid var(--trait);
-}
-.nav__lien { color: var(--encre); border-color: var(--trait); }
-.nav__lien:hover { color: var(--encre); border-color: var(--encre-douce); background: transparent; }
-.nav__lien[aria-current="page"] { color: var(--blanc); }
-.nav__bouton { color: var(--encre); border-color: var(--trait); }
-@media (max-width: 760px) {
-  .nav__liste { background: var(--blanc-casse); border-bottom-color: var(--trait); }
-}
+/* ---------- Qui sommes-nous : couleur à mi-chemin entre le blanc cassé
+   de l'accueil (#f6f1e9) et le rose vif de Nos valeurs (#d9578b) ---------- */
 
-/* ---------- Qui sommes-nous : transition blanc cassé → rose vif ---------- */
-
-.section--qui {
-  background: linear-gradient(180deg, var(--blanc-casse) 0%, #efc3d1 55%, var(--rose-vif) 100%);
-}
+.section--qui { background: #e8a4ba; }
 
 /* Fiches Liberté, Égalité, Solidarité : rose pâle bien visible */
 .section--valeurs .trio__carte { background: #f6cbd9; }
