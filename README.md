@@ -17,7 +17,10 @@ assets/favicon.svg  Icône d'onglet provisoire
 
 - Palette : **grenat** (rouge très sombre, couleur du parti), **rose**,
   **violet** et **noir**.
-- Polices : Bricolage Grotesque (titres et interface), Source Serif 4 (texte).
+- Écran d'accueil : fond noir, « Les » en bleu et « Humanistes » en rouge,
+  en Anton légèrement incliné.
+- Polices : Anton (grands titres), Bricolage Grotesque (sous-titres et
+  interface), Source Serif 4 (texte).
 - Les **symboles républicains** (bande tricolore, devise « Liberté, Égalité,
   Fraternité ») ont leur propre section. Ils ne sont jamais mélangés à
   l'identité du parti.
