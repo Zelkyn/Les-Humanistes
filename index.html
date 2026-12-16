@@ -5,7 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Les Humanistes</title>
   <meta name="description" content="Les Humanistes : une pensée indépendante de la recherche de la fortune, de la gloire et du pouvoir.">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/favicon-64.png" type="image/png">
+  <link rel="apple-touch-icon" href="assets/favicon-180.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Anton&family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
@@ -16,7 +17,7 @@
 
   <header class="entete">
     <div class="conteneur entete__barre">
-      <a class="marque" href="index.html">Les Humanistes</a>
+      <a class="marque" href="index.html" aria-label="Les Humanistes, accueil"><img src="assets/logo-clair.png" alt="" width="40" height="51"><span class="nom-parti" aria-hidden="true"><span class="nom-parti__les">Les</span> <span class="nom-parti__humanistes">Humanistes</span></span></a>
       <nav class="nav" aria-label="Navigation principale">
         <button class="nav__bouton" type="button" aria-expanded="false" aria-controls="menu">
           <span class="nav__bouton-icone" aria-hidden="true"></span> Menu
@@ -37,42 +38,10 @@
         <h1 class="ecran__titre" id="titre-site"><span class="ecran__les">Les</span> <span class="ecran__humanistes">Humanistes</span></h1>
         <p class="ecran__phrase">Une pensée indépendante de la recherche de la fortune, de la gloire et du pouvoir.</p>
       </div>
-      <a class="ecran__suite" href="#piliers" aria-label="Descendre vers la suite">↓</a>
+      <a class="ecran__suite" href="#qui-sommes-nous" aria-label="Descendre vers la suite">↓</a>
     </section>
 
-    <section class="section" id="piliers" style="scroll-margin-top:72px">
-      <div class="conteneur">
-        <h2>Nos piliers</h2>
-        <ul class="liste-ed">
-          <li class="liste-ed__item">
-            <span class="liste-ed__num">01</span>
-            <h3>L'humain dans sa globalité</h3>
-            <p><span class="a-rediger">[Résumé du pilier.]</span></p>
-            <a class="liste-ed__lien" href="valeurs.html#humain">Lire</a>
-          </li>
-          <li class="liste-ed__item">
-            <span class="liste-ed__num">02</span>
-            <h3>Égalité sans distinction</h3>
-            <p><span class="a-rediger">[Résumé du pilier.]</span></p>
-            <a class="liste-ed__lien" href="valeurs.html#egalite">Lire</a>
-          </li>
-          <li class="liste-ed__item">
-            <span class="liste-ed__num">03</span>
-            <h3>Socialisme</h3>
-            <p><span class="a-rediger">[Résumé du pilier.]</span></p>
-            <a class="liste-ed__lien" href="valeurs.html#socialisme">Lire</a>
-          </li>
-          <li class="liste-ed__item">
-            <span class="liste-ed__num">04</span>
-            <h3>Internationalisme</h3>
-            <p><span class="a-rediger">[Résumé du pilier.]</span></p>
-            <a class="liste-ed__lien" href="valeurs.html#internationalisme">Lire</a>
-          </li>
-        </ul>
-      </div>
-    </section>
-
-    <section class="section section--rose">
+    <section class="section section--rose" id="qui-sommes-nous" style="scroll-margin-top:80px">
       <div class="conteneur texte-deux">
         <div>
           <h2>Qui sommes-nous</h2>
@@ -80,6 +49,30 @@
         <div>
           <p class="chapo"><span class="a-rediger">[Présentation du parti : raison d'être, ce qui le distingue.]</span></p>
           <p><span class="a-rediger">[Deuxième paragraphe.]</span></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="nos-valeurs" aria-labelledby="titre-valeurs">
+      <div class="conteneur">
+        <span class="etiquette">Nos valeurs</span>
+        <h2 class="valeurs-accueil__phrase" id="titre-valeurs">Replaçons l'humain au centre de chacune de nos préoccupations</h2>
+        <div class="trio">
+          <a class="trio__carte" href="valeurs.html#liberte">
+            <h3 class="trio__titre">Liberté</h3>
+            <p><span class="a-rediger">[Résumé de la valeur.]</span></p>
+            <span class="trio__lien">Lire</span>
+          </a>
+          <a class="trio__carte" href="valeurs.html#egalite">
+            <h3 class="trio__titre">Égalité</h3>
+            <p><span class="a-rediger">[Résumé de la valeur.]</span></p>
+            <span class="trio__lien">Lire</span>
+          </a>
+          <a class="trio__carte" href="valeurs.html#solidarite">
+            <h3 class="trio__titre">Solidarité</h3>
+            <p><span class="a-rediger">[Résumé de la valeur.]</span></p>
+            <span class="trio__lien">Lire</span>
+          </a>
         </div>
       </div>
     </section>
@@ -123,7 +116,7 @@
     <div class="conteneur">
       <div class="pied__grille">
         <div>
-          <a class="marque" href="index.html">Les Humanistes</a>
+          <a class="marque" href="index.html" aria-label="Les Humanistes, accueil"><img src="assets/logo-clair.png" alt="" width="40" height="51"><span class="nom-parti" aria-hidden="true"><span class="nom-parti__les">Les</span> <span class="nom-parti__humanistes">Humanistes</span></span></a>
         </div>
         <div>
           <h3>Le parti</h3>
