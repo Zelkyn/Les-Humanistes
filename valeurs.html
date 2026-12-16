@@ -8,7 +8,7 @@
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght,SOFT@9..144,400..700,0..100&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
@@ -32,7 +32,7 @@
 
   <main id="contenu">
 
-    <section class="entete-page">
+    <section class="entete-page sombre">
       <div class="conteneur">
         <nav class="fil-ariane" aria-label="Fil d'Ariane"><a href="index.html">Accueil</a> / Nos valeurs</nav>
         <h1>Nos valeurs</h1>
@@ -41,80 +41,74 @@
     </section>
 
     <section class="section">
-      <div class="conteneur valeurs">
-        <article class="valeur" id="humain">
-          <div>
-            <div class="carte__numero">01</div>
+      <div class="conteneur">
+        <ul class="liste-ed liste-ed--large" style="margin-top:0">
+          <li class="liste-ed__item" id="humain">
+            <span class="liste-ed__num">01</span>
             <h2>L'humain dans sa globalité</h2>
-          </div>
-          <div>
-            <p><span class="a-rediger">[Explication de la valeur.]</span></p>
-            <p><span class="a-rediger">[Ce que cela change concrètement dans les décisions du parti.]</span></p>
-          </div>
-        </article>
-        <article class="valeur" id="egalite">
-          <div>
-            <div class="carte__numero">02</div>
+            <div class="liste-ed__texte">
+              <p><span class="a-rediger">[Explication de la valeur.]</span></p>
+              <p><span class="a-rediger">[Ce que cela change concrètement dans les décisions du parti.]</span></p>
+            </div>
+          </li>
+          <li class="liste-ed__item" id="egalite">
+            <span class="liste-ed__num">02</span>
             <h2>Égalité sans distinction</h2>
-          </div>
-          <div>
-            <p><span class="a-rediger">[Explication de la valeur.]</span></p>
-            <p><span class="a-rediger">[Ce que cela change concrètement dans les décisions du parti.]</span></p>
-          </div>
-        </article>
-        <article class="valeur" id="socialisme">
-          <div>
-            <div class="carte__numero">03</div>
+            <div class="liste-ed__texte">
+              <p><span class="a-rediger">[Explication de la valeur.]</span></p>
+              <p><span class="a-rediger">[Ce que cela change concrètement dans les décisions du parti.]</span></p>
+            </div>
+          </li>
+          <li class="liste-ed__item" id="socialisme">
+            <span class="liste-ed__num">03</span>
             <h2>Socialisme</h2>
-          </div>
-          <div>
-            <p><span class="a-rediger">[Explication de la valeur.]</span></p>
-            <p><span class="a-rediger">[Ce que cela change concrètement dans les décisions du parti.]</span></p>
-          </div>
-        </article>
-        <article class="valeur" id="internationalisme">
-          <div>
-            <div class="carte__numero">04</div>
+            <div class="liste-ed__texte">
+              <p><span class="a-rediger">[Explication de la valeur.]</span></p>
+              <p><span class="a-rediger">[Ce que cela change concrètement dans les décisions du parti.]</span></p>
+            </div>
+          </li>
+          <li class="liste-ed__item" id="internationalisme">
+            <span class="liste-ed__num">04</span>
             <h2>Internationalisme</h2>
-          </div>
-          <div>
-            <p><span class="a-rediger">[Explication de la valeur.]</span></p>
-            <p><span class="a-rediger">[Ce que cela change concrètement dans les décisions du parti.]</span></p>
-          </div>
-        </article>
+            <div class="liste-ed__texte">
+              <p><span class="a-rediger">[Explication de la valeur.]</span></p>
+              <p><span class="a-rediger">[Ce que cela change concrètement dans les décisions du parti.]</span></p>
+            </div>
+          </li>
+        </ul>
       </div>
     </section>
 
-    <section class="section section--papier">
-      <div class="conteneur deux-colonnes" style="align-items:start">
-        <div>
+    <section class="section section--rose">
+      <div class="conteneur engagements">
+        <div class="engagement">
           <span class="etiquette">Notre engagement</span>
           <h2>Ce qui ne guidera jamais nos décisions.</h2>
           <p><span class="a-rediger">[Texte sur le refus de privilégier les intérêts économiques, la renommée ou le pouvoir.]</span></p>
-          <ul class="pastilles pastilles--barrees" aria-label="Intérêts que nous refusons de privilégier"><li>Intérêts économiques</li><li>Renommée</li><li>Pouvoir</li></ul>
+          <ul class="mots" aria-label="Intérêts que nous refusons de privilégier"><li>Intérêts économiques</li><li>Renommée</li><li>Pouvoir</li></ul>
         </div>
-        <div>
+        <div class="engagement">
           <span class="etiquette">Sans distinction</span>
           <h2>Chaque personne compte autant.</h2>
           <p><span class="a-rediger">[Texte sur l'égalité de traitement de chaque personne.]</span></p>
-          <ul class="pastilles pastilles--barrees" aria-label="Critères qui n'entrent jamais en compte"><li>Origine</li><li>Ethnie</li><li>Couleur de peau</li><li>Genre</li><li>Religion</li><li>Couleur politique</li></ul>
+          <ul class="mots" aria-label="Critères qui n'entrent jamais en compte"><li>Origine</li><li>Ethnie</li><li>Couleur de peau</li><li>Genre</li><li>Religion</li><li>Couleur politique</li></ul>
         </div>
       </div>
     </section>
 
-    <!-- Espace républicain : volontairement séparé de l'identité du parti -->
-    <section class="section section--bleu republique" aria-labelledby="titre-republique">
+    <!-- Espace républicain : séparé de l'identité du parti -->
+    <section class="section sombre republique" aria-labelledby="titre-republique">
       <div class="conteneur">
-        <div class="tricolore tricolore--court" aria-hidden="true"></div>
+        <div class="tricolore" aria-hidden="true"></div>
         <h2 id="titre-republique" class="devise"><span>Liberté</span><span>Égalité</span><span>Fraternité</span></h2>
         <p class="chapo"><span class="a-rediger">[Texte : la place de la République et de la France dans notre projet.]</span></p>
       </div>
     </section>
 
-    <section class="section section--rouge">
+    <section class="section sombre sombre--grenat">
       <div class="conteneur appel">
         <h2>Nos valeurs se traduisent en propositions.</h2>
-        <a class="bouton bouton--clair" href="programme.html">Voir le programme</a>
+        <a class="bouton bouton--rose" href="programme.html">Voir le programme</a>
       </div>
     </section>
 
@@ -125,7 +119,7 @@
       <div class="pied__grille">
         <div>
           <a class="marque" href="index.html">les humanistes</a>
-          <p style="margin-top:0.9rem">L'humain, dans sa globalité, au centre de chaque décision.</p>
+          <p style="margin-top:1rem">Gauche socialiste et internationaliste.</p>
         </div>
         <div>
           <h3>Le parti</h3>
