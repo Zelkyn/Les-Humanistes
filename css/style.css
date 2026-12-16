@@ -32,6 +32,11 @@
   --drapeau-bleu: #1f3a8a;
   --drapeau-rouge: #d42a2f;
 
+  /* Titre d'accueil : bleu et rouge assez lumineux pour rester lisibles sur le noir */
+  --bleu-titre: #3463dc;
+  --rouge-titre: #d2152f;
+
+  --police-massive: "Anton", "Impact", "Arial Narrow", sans-serif;
   --police-titre: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
   --police-texte: "Source Serif 4", Georgia, "Times New Roman", serif;
   --police-ui: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
@@ -64,8 +69,14 @@ h1, h2, h3 {
   letter-spacing: -0.025em;
   margin: 0 0 0.5em;
 }
-h1 { font-size: clamp(2.6rem, 7vw, 5.4rem); font-weight: 800; letter-spacing: -0.035em; }
-h2 { font-size: clamp(1.9rem, 4vw, 3rem); }
+h1, h2 {
+  font-family: var(--police-massive);
+  font-weight: 400;
+  letter-spacing: 0.005em;
+  line-height: 1.04;
+}
+h1 { font-size: clamp(2.8rem, 7vw, 5.6rem); }
+h2 { font-size: clamp(2rem, 4.2vw, 3.2rem); }
 h3 { font-size: clamp(1.25rem, 2vw, 1.5rem); letter-spacing: -0.015em; }
 
 p { margin: 0 0 1em; }
@@ -231,42 +242,55 @@ p { margin: 0 0 1em; }
 .chapo { font-size: clamp(1.15rem, 2vw, 1.35rem); max-width: 56ch; color: var(--encre-douce); }
 .sombre .chapo { color: #d8c6ce; }
 
-/* ---------- Accueil : ouverture ---------- */
+/* ---------- Accueil : écran d'ouverture ---------- */
 
-.ouverture { padding: clamp(64px, 10vw, 140px) 0 clamp(64px, 9vw, 120px); }
-.ouverture__grille {
-  display: grid; gap: clamp(2.5rem, 6vw, 5rem);
-  grid-template-columns: 1fr; align-items: end;
+.ecran {
+  min-height: calc(100vh - 72px);
+  min-height: calc(100svh - 72px);
+  display: grid;
+  place-items: center;
+  text-align: center;
+  padding: 56px 0 96px;
+  position: relative;
+  background: #000;
 }
-@media (min-width: 940px) { .ouverture__grille { grid-template-columns: 1.5fr 1fr; } }
-.ouverture h1 { color: var(--rose-pale); max-width: 12ch; }
-.ouverture h1 em { font-style: normal; color: var(--rose); }
-.ouverture__actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 2rem; }
-
-/* Encadré « déclaration » : la ligne du parti, en texte seul */
-.declaration {
-  background: var(--grenat);
-  color: var(--rose-pale);
-  border-radius: var(--rayon);
-  padding: clamp(1.5rem, 3vw, 2.25rem);
+.ecran__titre {
+  margin: 0;
+  font-family: var(--police-massive);
+  font-weight: 400;
+  font-size: clamp(3.4rem, 12vw, 12rem);
+  line-height: 0.95;
+  white-space: nowrap;
+  letter-spacing: 0.01em;
+  transform: skewX(-8deg);
 }
-.declaration__titre {
-  font: 700 0.85rem var(--police-ui);
-  letter-spacing: 0.08em; text-transform: uppercase;
-  color: var(--rose); margin: 0 0 1rem;
+.ecran__titre span { display: inline-block; }
+.ecran__les { color: var(--bleu-titre); }
+.ecran__humanistes { color: var(--rouge-titre); }
+.ecran__phrase {
+  max-width: 40ch;
+  margin: clamp(1.5rem, 3vw, 2.5rem) auto 0;
+  font: 400 clamp(1.1rem, 2vw, 1.45rem) / 1.5 var(--police-texte);
+  color: #d8c6ce;
 }
-.declaration ul { list-style: none; margin: 0; padding: 0; }
-.declaration li {
-  font: 700 clamp(1.4rem, 2.6vw, 1.9rem) / 1.25 var(--police-titre);
-  letter-spacing: -0.02em;
-  padding: 0.45rem 0;
-  border-bottom: 1px solid rgba(246, 227, 233, 0.18);
-  text-decoration: line-through;
-  text-decoration-thickness: 3px;
-  text-decoration-color: var(--rose);
+.ecran__suite {
+  position: absolute;
+  left: 50%; bottom: 28px;
+  transform: translateX(-50%);
+  width: 44px; height: 44px;
+  display: grid; place-items: center;
+  border: 1px solid var(--trait-sombre);
+  border-radius: 50%;
+  color: #d8c6ce;
+  text-decoration: none;
+  font: 600 1.1rem var(--police-ui);
+  transition: border-color 0.2s, color 0.2s;
 }
-.declaration li:last-child { border-bottom: 0; }
-.declaration p { margin: 1.25rem 0 0; font-size: 1.05rem; color: #f0d3dc; }
+.ecran__suite:hover { border-color: var(--rose); color: var(--rose); }
+@media (max-width: 520px) {
+  .ecran__titre { font-size: 19vw; white-space: normal; }
+  .ecran__titre span { display: block; }
+}
 
 /* ---------- Deux colonnes de texte ---------- */
 
@@ -335,6 +359,7 @@ p { margin: 0 0 1em; }
 }
 .tuile:hover { background: var(--violet); }
 .tuile h3 { color: var(--rose-pale); margin: 0; }
+.tuile p { color: #cdb9c3; }
 .tuile p { margin: 0; }
 .tuile__lien { margin-top: auto; font: 600 1rem var(--police-ui); color: var(--rose); }
 .tuile__lien::after { content: " →"; }
@@ -367,6 +392,7 @@ p { margin: 0 0 1em; }
   gap: 1.5rem;
 }
 .appel h2 { margin: 0; max-width: 22ch; color: var(--rose-pale); }
+.sombre h2 { color: var(--rose-pale); }
 
 /* ---------- En-tête de page intérieure ---------- */
 
