@@ -18,7 +18,7 @@
     });
   }
 
-  // ---------- Page Programme ----------
+  // ---------- Page Propositions ----------
   var themes = Array.prototype.slice.call(document.querySelectorAll(".theme"));
   if (!themes.length) return;
 
@@ -35,7 +35,7 @@
     });
   });
 
-  // Ouvre le thème ciblé par l'ancre (ex. programme.html#sante)
+  // Ouvre le thème ciblé par l'ancre (ex. propositions.html#sante)
   function ouvrirDepuisAncre() {
     var cible = location.hash && document.getElementById(location.hash.slice(1));
     if (cible && cible.classList.contains("theme")) {

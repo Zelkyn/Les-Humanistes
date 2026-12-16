@@ -595,8 +595,8 @@ p { margin: 0 0 1em; }
    → Programme (violet prune qui s'assombrit) → République (noir) */
 
 :root {
-  --rose-vif: #e0508a;
-  --rose-vif-fonce: #bf377c;
+  --rose-vif: #d9578b;
+  --rose-vif-fonce: #b83e7c;
   --prune: #852b70;
   --prune-fonce: #2e1530;
 }
@@ -621,3 +621,17 @@ p { margin: 0 0 1em; }
 .section--programme .tuile { background: rgba(20, 13, 18, 0.32); }
 .section--programme .tuile:hover { background: rgba(20, 13, 18, 0.5); }
 .section--programme .tuile p { color: #e3cfdb; }
+
+/* ---------- Écran d'accueil sur fond blanc cassé ---------- */
+
+:root { --blanc-casse: #f6f1e9; }
+.ecran {
+  background: var(--blanc-casse);
+  color: var(--encre);
+}
+.ecran__phrase { color: var(--encre-douce); }
+.ecran__suite { border-color: var(--trait); color: var(--encre-douce); }
+.ecran__suite:hover { border-color: var(--rouge-titre); color: var(--rouge-titre); }
+
+/* Cartes Liberté, Égalité, Solidarité : rose pâle */
+.section--valeurs .trio__carte { background: var(--rose-pale); }
