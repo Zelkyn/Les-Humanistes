@@ -24,8 +24,9 @@ assets/favicon-*.png      Icônes d'onglet générées à partir du logo
   « Humanistes » en rouge profond, en Anton légèrement incliné.
 - Polices : Anton (grands titres), Bricolage Grotesque (sous-titres et
   interface), Source Serif 4 (texte).
-- Les **symboles républicains** (bande tricolore, devise « Liberté, Égalité,
-  Fraternité ») ont leur propre section. Ils ne sont jamais mélangés à
+- Les **symboles républicains et européens** (drapeau français entouré des
+  douze étoiles de l'Union européenne, « Liberté, Égalité, Solidarité ») ont
+  leur propre section. Ils ne sont jamais mélangés à
   l'identité des Humanistes.
 - **Anonymat :** le site ne contient aucune photo, aucun nom ni aucun
   élément permettant d'identifier une personne.
