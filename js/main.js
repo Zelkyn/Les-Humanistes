@@ -55,12 +55,10 @@
       var ouvrir = carte.getAttribute("aria-expanded") !== "true";
       cartes.forEach(function (autre) {
         autre.setAttribute("aria-expanded", "false");
-        autre.querySelector(".trio__lien").textContent = "Lire";
         document.getElementById(autre.getAttribute("aria-controls")).hidden = true;
       });
       if (ouvrir) {
         carte.setAttribute("aria-expanded", "true");
-        carte.querySelector(".trio__lien").textContent = "Fermer";
         var detail = document.getElementById(carte.getAttribute("aria-controls"));
         detail.hidden = false;
         var bas = detail.getBoundingClientRect().bottom;
