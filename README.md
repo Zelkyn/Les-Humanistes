@@ -1,6 +1,7 @@
 # Les Humanistes — site web
 
-Site statique (HTML, CSS, JavaScript sans dépendance) du parti **Les Humanistes**.
+Site statique (HTML, CSS, JavaScript sans dépendance) **Les Humanistes**. Les Humanistes ne sont ni un parti, ni une association,
+ni un mouvement : le projet n'existe que sur ce site.
 
 ## Structure
 
@@ -17,15 +18,15 @@ assets/favicon-*.png      Icônes d'onglet générées à partir du logo
 
 ## Principes graphiques
 
-- Palette : **grenat** (rouge très sombre, couleur du parti), **rose**,
+- Palette : **grenat** (rouge très sombre, couleur des Humanistes), **rose**,
   **violet** et **noir**.
-- Nom du parti (écran d'accueil, en-tête, pied de page) : « Les » en bleu,
+- Nom (écran d'accueil, en-tête, pied de page) : « Les » en bleu,
   « Humanistes » en rouge profond, en Anton légèrement incliné.
 - Polices : Anton (grands titres), Bricolage Grotesque (sous-titres et
   interface), Source Serif 4 (texte).
 - Les **symboles républicains** (bande tricolore, devise « Liberté, Égalité,
   Fraternité ») ont leur propre section. Ils ne sont jamais mélangés à
-  l'identité du parti.
+  l'identité des Humanistes.
 - **Anonymat :** le site ne contient aucune photo, aucun nom ni aucun
   élément permettant d'identifier une personne.
 
