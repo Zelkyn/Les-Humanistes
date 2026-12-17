@@ -171,7 +171,7 @@ p { margin: 0 0 1em; }
   transition: border-color 0.15s, color 0.15s, background 0.15s;
 }
 .nav__lien:hover { color: var(--blanc); border-color: #8d7a86; }
-.nav__lien[aria-current="page"] {
+.nav__lien[aria-current="true"] {
   background: var(--rouge-titre);
   border-color: var(--rouge-titre);
   color: var(--blanc);
@@ -713,3 +713,78 @@ sup { line-height: 0; font-size: 0.7em; }
 
 /* ---------- Espace républicain : drapeau et étoiles ---------- */
 .embleme { width: 150px; height: 150px; margin: 0 auto 1.75rem; }
+
+/* =========================================================
+   Site sur une seule page
+   ========================================================= */
+
+section[id] { scroll-margin-top: 80px; }
+
+/* Flèche pour descendre vers l'espace suivant */
+.section--qui, .section--valeurs { position: relative; padding-bottom: calc(clamp(64px, 9vw, 120px) + 64px); }
+.fleche-suite {
+  position: absolute;
+  left: 50%; bottom: 28px;
+  transform: translateX(-50%);
+  width: 44px; height: 44px;
+  display: grid; place-items: center;
+  border: 1px solid currentColor;
+  border-radius: 50%;
+  text-decoration: none;
+  font: 600 1.1rem var(--police-ui);
+  transition: background 0.2s, color 0.2s;
+  color: var(--encre);
+  opacity: 0.75;
+}
+.fleche-suite:hover { opacity: 1; }
+.ecran .fleche-suite { border-color: var(--trait); color: var(--encre-douce); opacity: 1; }
+.ecran .fleche-suite:hover { border-color: var(--rouge-titre); color: var(--rouge-titre); }
+.section--valeurs .fleche-suite { color: var(--noir); }
+
+/* Fiches des valeurs : elles s'ouvrent sur place */
+button.trio__carte {
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+  width: 100%;
+}
+.trio__titre { display: block; }
+.trio__resume { color: var(--encre-douce); }
+.trio__carte[aria-expanded="true"] { background: var(--blanc-casse); box-shadow: 0 16px 34px rgba(46, 21, 48, 0.28); }
+.trio__carte[aria-expanded="true"] .trio__lien::after { content: " ↑"; }
+
+.valeur-detail {
+  margin-top: 1.25rem;
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+  background: var(--blanc-casse);
+  border-left: 5px solid var(--rouge-titre);
+  border-radius: var(--rayon);
+}
+.valeur-detail[hidden] { display: none; }
+.valeur-detail h3 { font-family: var(--police-massive); font-weight: 400; font-size: clamp(1.8rem, 3.2vw, 2.4rem); }
+.valeur-detail p { max-width: 70ch; }
+
+.section--valeurs .engagements { margin-top: clamp(2.5rem, 5vw, 3.5rem); }
+.section--valeurs .engagement { background: #f4becf; border-color: transparent; }
+.section--valeurs .engagement h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); }
+.section--valeurs .mots li { background: var(--blanc-casse); }
+
+/* Propositions sur fond rouge */
+.section--programme h2 { margin-bottom: 1.5rem; }
+.section--programme .recherche input { background: rgba(255, 255, 255, 0.95); border-color: transparent; }
+.section--programme .filtre { color: #f6e3e9; border-color: rgba(255, 255, 255, 0.35); }
+.section--programme .filtre:hover { color: var(--blanc); border-color: var(--blanc); }
+.section--programme .filtre[aria-pressed="true"] { background: var(--blanc-casse); border-color: var(--blanc-casse); color: var(--rouge-titre); }
+.section--programme .themes { border-top-color: rgba(255, 255, 255, 0.6); }
+.section--programme .theme { border-bottom-color: rgba(255, 255, 255, 0.22); }
+.section--programme .theme__num { color: var(--rose); }
+.section--programme .theme__meta { color: #f0cdd6; }
+.section--programme .theme__entete:hover .theme__nom { color: var(--rose-pale); }
+.section--programme .theme__plus { border-color: rgba(255, 255, 255, 0.4); }
+.section--programme .theme__plus::before, .section--programme .theme__plus::after { background: var(--blanc); }
+.section--programme .theme__entete[aria-expanded="true"] .theme__plus { background: var(--blanc-casse); border-color: var(--blanc-casse); }
+.section--programme .theme__entete[aria-expanded="true"] .theme__plus::before,
+.section--programme .theme__entete[aria-expanded="true"] .theme__plus::after { background: var(--rouge-titre); }
+.section--programme .propositions li { background: rgba(20, 13, 18, 0.22); border-left-color: var(--rose); }
+.section--programme .propositions li::before { color: var(--rose); }
+.section--programme .aucun-resultat { color: #f0cdd6; }

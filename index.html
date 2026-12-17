@@ -17,15 +17,16 @@
 
   <header class="entete">
     <div class="conteneur entete__barre">
-      <a class="marque" href="index.html" aria-label="Les Humanistes, accueil"><img src="assets/logo-clair.png" alt="" width="40" height="51"><span class="nom-parti" aria-hidden="true"><span class="nom-parti__les">Les</span> <span class="nom-parti__humanistes">Humanistes</span></span></a>
+      <a class="marque" href="#accueil" aria-label="Les Humanistes, accueil"><img src="assets/logo-clair.png" alt="" width="40" height="51"><span class="nom-parti" aria-hidden="true"><span class="nom-parti__les">Les</span> <span class="nom-parti__humanistes">Humanistes</span></span></a>
       <nav class="nav" aria-label="Navigation principale">
         <button class="nav__bouton" type="button" aria-expanded="false" aria-controls="menu">
           <span class="nav__bouton-icone" aria-hidden="true"></span> Menu
         </button>
         <ul class="nav__liste" id="menu">
-          <li><a class="nav__lien" href="index.html" aria-current="page">Accueil</a></li>
-          <li><a class="nav__lien" href="valeurs.html">Nos valeurs</a></li>
-          <li><a class="nav__lien" href="propositions.html">Propositions</a></li>
+          <li><a class="nav__lien" href="#accueil" aria-current="true">Accueil</a></li>
+          <li><a class="nav__lien" href="#presentation">Présentation</a></li>
+          <li><a class="nav__lien" href="#valeurs">Valeurs</a></li>
+          <li><a class="nav__lien" href="#propositions">Propositions</a></li>
         </ul>
       </nav>
     </div>
@@ -33,22 +34,21 @@
 
   <main id="contenu">
 
-    <section class="ecran sombre" aria-labelledby="titre-site">
+    <section class="ecran sombre" id="accueil" aria-labelledby="titre-site">
       <div class="conteneur">
         <h1 class="ecran__titre" id="titre-site"><span class="ecran__les">Les</span> <span class="ecran__humanistes">Humanistes</span></h1>
         <p class="ecran__phrase">Une pensée indépendante de la recherche de la fortune, de la gloire et du pouvoir.</p>
       </div>
-      <a class="ecran__suite" href="#qui-sommes-nous" aria-label="Descendre vers la suite">↓</a>
+      <a class="ecran__suite fleche-suite" href="#presentation" aria-label="Descendre vers la présentation">↓</a>
     </section>
 
-    <section class="section section--qui" id="qui-sommes-nous" style="scroll-margin-top:80px">
+    <section class="section section--qui" id="presentation">
       <div class="conteneur">
         <h2>Qui sommes-nous</h2>
 
         <div class="qui__blocs">
           <div>
             <h3>Pourquoi ce site</h3>
-            <p>Cette vision, nous ne la retrouvons dans aucun des partis actuels, ni dans le débat tel que les médias le présentent.</p>
             <p>Nous n’avons absolument pas la prétention d’inventer un nouveau courant philosophique, ni même de vous faire découvrir des idées que vous n’auriez jamais rencontrées auparavant. Vous reconnaîtrez sans aucun doute des influences de Marx, de Mélenchon, d’Attal, de De Gaulle ou de Villepin. Nous avons puisé dans certaines de leurs réflexions et dans différents fragments de leur pensée afin de construire notre propre vision politique.</p>
             <p>Les partis jouent selon des règles qui les dépassent. Pour exister, ils doivent gagner des élections&nbsp;; pour gagner, ils doivent aller chercher des voix un peu partout et plaire au plus grand nombre. Leurs décisions finissent par suivre le calcul électoral, les arrangements et les stratégies de communication plus que leurs convictions, et ils en viennent à simplifier leur discours jusqu'à sous-estimer celles et ceux à qui ils s'adressent.</p>
             <p>Nous n'avons pas ces contraintes. Cela nous laisse libres de dire ce que nous pensons, même quand ça ne rapporte aucune voix, et de parler à nos lecteurs comme à des personnes capables de se faire leur propre avis.</p>
@@ -67,53 +67,220 @@
           </div>
         </div>
       </div>
+      <a class="fleche-suite" href="#valeurs" aria-label="Descendre vers les valeurs">↓</a>
     </section>
 
-    <section class="section section--valeurs" id="nos-valeurs" aria-labelledby="titre-valeurs">
+    <section class="section section--valeurs" id="valeurs" aria-labelledby="titre-valeurs">
       <div class="conteneur">
         <h2 id="titre-valeurs">Nos valeurs</h2>
         <p class="phrase-valeurs">Replaçons l'humain au centre de chacune de nos préoccupations</p>
         <div class="trio">
-          <a class="trio__carte" href="valeurs.html#liberte">
-            <h3 class="trio__titre">Liberté</h3>
-            <p><span class="a-rediger">[Résumé de la valeur.]</span></p>
+          <button class="trio__carte" type="button" aria-expanded="false" aria-controls="valeur-liberte">
+            <span class="trio__titre">Liberté</span>
+            <span class="trio__resume"><span class="a-rediger">[Résumé de la valeur.]</span></span>
             <span class="trio__lien">Lire</span>
-          </a>
-          <a class="trio__carte" href="valeurs.html#egalite">
-            <h3 class="trio__titre">Égalité</h3>
-            <p><span class="a-rediger">[Résumé de la valeur.]</span></p>
+          </button>
+          <button class="trio__carte" type="button" aria-expanded="false" aria-controls="valeur-egalite">
+            <span class="trio__titre">Égalité</span>
+            <span class="trio__resume"><span class="a-rediger">[Résumé de la valeur.]</span></span>
             <span class="trio__lien">Lire</span>
-          </a>
-          <a class="trio__carte" href="valeurs.html#solidarite">
-            <h3 class="trio__titre">Solidarité</h3>
-            <p><span class="a-rediger">[Résumé de la valeur.]</span></p>
+          </button>
+          <button class="trio__carte" type="button" aria-expanded="false" aria-controls="valeur-solidarite">
+            <span class="trio__titre">Solidarité</span>
+            <span class="trio__resume"><span class="a-rediger">[Résumé de la valeur.]</span></span>
             <span class="trio__lien">Lire</span>
-          </a>
+          </button>
+        </div>
+        <div class="valeur-detail" id="valeur-liberte" hidden>
+          <h3>Liberté</h3>
+          <p><span class="a-rediger">[Explication de la valeur.]</span></p>
+          <p><span class="a-rediger">[Ce que cela change concrètement.]</span></p>
+        </div>
+        <div class="valeur-detail" id="valeur-egalite" hidden>
+          <h3>Égalité</h3>
+          <p><span class="a-rediger">[Explication de la valeur.]</span></p>
+          <p><span class="a-rediger">[Ce que cela change concrètement.]</span></p>
+        </div>
+        <div class="valeur-detail" id="valeur-solidarite" hidden>
+          <h3>Solidarité</h3>
+          <p><span class="a-rediger">[Explication de la valeur.]</span></p>
+          <p><span class="a-rediger">[Ce que cela change concrètement.]</span></p>
+        </div>
+        <div class="engagements">
+        <div class="engagement">
+          <h2>Indépendance</h2>
+          <p><span class="a-rediger">[Texte sur le refus de rechercher la fortune, la gloire ou le pouvoir.]</span></p>
+          <ul class="mots" aria-label="Ce que nous refusons de rechercher"><li>Fortune</li><li>Gloire</li><li>Pouvoir</li></ul>
+        </div>
+        <div class="engagement">
+          <h2>Sans distinction</h2>
+          <p><span class="a-rediger">[Texte sur l'égalité de traitement de chaque personne.]</span></p>
+          <ul class="mots" aria-label="Critères qui n'entrent jamais en compte"><li>Origine</li><li>Ethnie</li><li>Couleur de peau</li><li>Genre</li><li>Religion</li><li>Couleur politique</li></ul>
+        </div>
         </div>
       </div>
+      <a class="fleche-suite" href="#propositions" aria-label="Descendre vers les propositions">↓</a>
     </section>
 
-    <section class="section sombre section--programme">
+    <section class="section sombre section--programme" id="propositions" aria-labelledby="titre-propositions">
       <div class="conteneur">
-        <h2>Propositions</h2>
-        <div class="tuiles">
-          <a class="tuile" href="propositions.html#sante">
-            <h3>Santé</h3>
-            <p><span class="a-rediger">[Accroche du thème.]</span></p>
-            <span class="tuile__lien">Les propositions</span>
-          </a>
-          <a class="tuile" href="propositions.html#travail">
-            <h3>Travail et salaires</h3>
-            <p><span class="a-rediger">[Accroche du thème.]</span></p>
-            <span class="tuile__lien">Les propositions</span>
-          </a>
-          <a class="tuile" href="propositions.html#education">
-            <h3>Éducation</h3>
-            <p><span class="a-rediger">[Accroche du thème.]</span></p>
-            <span class="tuile__lien">Les propositions</span>
-          </a>
+        <h2 id="titre-propositions">Propositions</h2>
+        <div class="outils">
+          <div class="recherche">
+            <label for="champ-recherche" class="visuellement-cache">Rechercher une proposition</label>
+            <input id="champ-recherche" type="search" placeholder="Rechercher une proposition…" autocomplete="off">
+          </div>
+          <div class="filtres" role="group" aria-label="Filtrer par thème">
+            <button class="filtre" type="button" data-filtre="tous" aria-pressed="true">Tous</button>
+            <button class="filtre" type="button" data-filtre="sante" aria-pressed="false">Santé</button>
+            <button class="filtre" type="button" data-filtre="travail" aria-pressed="false">Travail et salaires</button>
+            <button class="filtre" type="button" data-filtre="education" aria-pressed="false">Éducation</button>
+            <button class="filtre" type="button" data-filtre="logement" aria-pressed="false">Logement</button>
+            <button class="filtre" type="button" data-filtre="ecologie" aria-pressed="false">Écologie</button>
+            <button class="filtre" type="button" data-filtre="services-publics" aria-pressed="false">Services publics</button>
+            <button class="filtre" type="button" data-filtre="democratie" aria-pressed="false">Démocratie</button>
+            <button class="filtre" type="button" data-filtre="international" aria-pressed="false">International</button>
+          </div>
         </div>
-        <p style="margin-top:2rem"><a class="bouton bouton--rose" href="propositions.html">Toutes les propositions</a></p>
+        <div class="themes">
+          <section class="theme" id="sante" data-theme="sante">
+            <h2 class="theme__titre-h">
+              <button class="theme__entete" type="button" aria-expanded="false" aria-controls="corps-sante">
+                <span class="theme__num">01</span>
+                <span><span class="theme__nom">Santé</span><span class="theme__meta">3 propositions</span></span>
+                <span class="theme__plus" aria-hidden="true"></span>
+              </button>
+            </h2>
+            <div class="theme__corps" id="corps-sante" hidden>
+              <p><span class="a-rediger">[Constat et objectifs du thème « Santé ».]</span></p>
+              <ol class="propositions">
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+              </ol>
+            </div>
+          </section>
+          <section class="theme" id="travail" data-theme="travail">
+            <h2 class="theme__titre-h">
+              <button class="theme__entete" type="button" aria-expanded="false" aria-controls="corps-travail">
+                <span class="theme__num">02</span>
+                <span><span class="theme__nom">Travail et salaires</span><span class="theme__meta">3 propositions</span></span>
+                <span class="theme__plus" aria-hidden="true"></span>
+              </button>
+            </h2>
+            <div class="theme__corps" id="corps-travail" hidden>
+              <p><span class="a-rediger">[Constat et objectifs du thème « Travail et salaires ».]</span></p>
+              <ol class="propositions">
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+              </ol>
+            </div>
+          </section>
+          <section class="theme" id="education" data-theme="education">
+            <h2 class="theme__titre-h">
+              <button class="theme__entete" type="button" aria-expanded="false" aria-controls="corps-education">
+                <span class="theme__num">03</span>
+                <span><span class="theme__nom">Éducation</span><span class="theme__meta">3 propositions</span></span>
+                <span class="theme__plus" aria-hidden="true"></span>
+              </button>
+            </h2>
+            <div class="theme__corps" id="corps-education" hidden>
+              <p><span class="a-rediger">[Constat et objectifs du thème « Éducation ».]</span></p>
+              <ol class="propositions">
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+              </ol>
+            </div>
+          </section>
+          <section class="theme" id="logement" data-theme="logement">
+            <h2 class="theme__titre-h">
+              <button class="theme__entete" type="button" aria-expanded="false" aria-controls="corps-logement">
+                <span class="theme__num">04</span>
+                <span><span class="theme__nom">Logement</span><span class="theme__meta">3 propositions</span></span>
+                <span class="theme__plus" aria-hidden="true"></span>
+              </button>
+            </h2>
+            <div class="theme__corps" id="corps-logement" hidden>
+              <p><span class="a-rediger">[Constat et objectifs du thème « Logement ».]</span></p>
+              <ol class="propositions">
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+              </ol>
+            </div>
+          </section>
+          <section class="theme" id="ecologie" data-theme="ecologie">
+            <h2 class="theme__titre-h">
+              <button class="theme__entete" type="button" aria-expanded="false" aria-controls="corps-ecologie">
+                <span class="theme__num">05</span>
+                <span><span class="theme__nom">Écologie</span><span class="theme__meta">3 propositions</span></span>
+                <span class="theme__plus" aria-hidden="true"></span>
+              </button>
+            </h2>
+            <div class="theme__corps" id="corps-ecologie" hidden>
+              <p><span class="a-rediger">[Constat et objectifs du thème « Écologie ».]</span></p>
+              <ol class="propositions">
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+              </ol>
+            </div>
+          </section>
+          <section class="theme" id="services-publics" data-theme="services-publics">
+            <h2 class="theme__titre-h">
+              <button class="theme__entete" type="button" aria-expanded="false" aria-controls="corps-services-publics">
+                <span class="theme__num">06</span>
+                <span><span class="theme__nom">Services publics</span><span class="theme__meta">3 propositions</span></span>
+                <span class="theme__plus" aria-hidden="true"></span>
+              </button>
+            </h2>
+            <div class="theme__corps" id="corps-services-publics" hidden>
+              <p><span class="a-rediger">[Constat et objectifs du thème « Services publics ».]</span></p>
+              <ol class="propositions">
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+              </ol>
+            </div>
+          </section>
+          <section class="theme" id="democratie" data-theme="democratie">
+            <h2 class="theme__titre-h">
+              <button class="theme__entete" type="button" aria-expanded="false" aria-controls="corps-democratie">
+                <span class="theme__num">07</span>
+                <span><span class="theme__nom">Démocratie</span><span class="theme__meta">3 propositions</span></span>
+                <span class="theme__plus" aria-hidden="true"></span>
+              </button>
+            </h2>
+            <div class="theme__corps" id="corps-democratie" hidden>
+              <p><span class="a-rediger">[Constat et objectifs du thème « Démocratie ».]</span></p>
+              <ol class="propositions">
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+              </ol>
+            </div>
+          </section>
+          <section class="theme" id="international" data-theme="international">
+            <h2 class="theme__titre-h">
+              <button class="theme__entete" type="button" aria-expanded="false" aria-controls="corps-international">
+                <span class="theme__num">08</span>
+                <span><span class="theme__nom">International</span><span class="theme__meta">3 propositions</span></span>
+                <span class="theme__plus" aria-hidden="true"></span>
+              </button>
+            </h2>
+            <div class="theme__corps" id="corps-international" hidden>
+              <p><span class="a-rediger">[Constat et objectifs du thème « International ».]</span></p>
+              <ol class="propositions">
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+                <li><span class="a-rediger">[Proposition à rédiger.]</span></li>
+              </ol>
+            </div>
+          </section>
+        </div>
+        <p class="aucun-resultat" hidden>Aucune proposition ne correspond à votre recherche.</p>
       </div>
     </section>
 
@@ -132,14 +299,15 @@
     <div class="conteneur">
       <div class="pied__grille">
         <div>
-          <a class="marque" href="index.html" aria-label="Les Humanistes, accueil"><img src="assets/logo-clair.png" alt="" width="40" height="51"><span class="nom-parti" aria-hidden="true"><span class="nom-parti__les">Les</span> <span class="nom-parti__humanistes">Humanistes</span></span></a>
+          <a class="marque" href="#accueil" aria-label="Les Humanistes, accueil"><img src="assets/logo-clair.png" alt="" width="40" height="51"><span class="nom-parti" aria-hidden="true"><span class="nom-parti__les">Les</span> <span class="nom-parti__humanistes">Humanistes</span></span></a>
         </div>
         <div>
           <h3>Le site</h3>
           <ul>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="valeurs.html">Nos valeurs</a></li>
-            <li><a href="propositions.html">Propositions</a></li>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#presentation">Présentation</a></li>
+            <li><a href="#valeurs">Valeurs</a></li>
+            <li><a href="#propositions">Propositions</a></li>
           </ul>
         </div>
         <div>
