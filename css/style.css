@@ -666,3 +666,50 @@ p { margin: 0 0 1em; }
   max-width: 60ch;
 }
 sup { line-height: 0; font-size: 0.7em; }
+
+/* =========================================================
+   Couleurs des sections de l'accueil
+   Limites nettes entre sections ; à l'intérieur de chacune,
+   un dégradé très léger vers la couleur voisine.
+   ========================================================= */
+
+/* Qui sommes-nous : rose pâle (le même que les fiches des valeurs),
+   à peine plus clair en haut, à peine plus vif en bas */
+.section--qui { background: linear-gradient(180deg, #f4c7d4 0%, #f4becf 50%, #efabc3 100%); }
+
+/* Nos valeurs : rose vif, à peine plus pâle en haut, à peine plus rouge en bas */
+.section--valeurs { background: linear-gradient(180deg, #de6a97 0%, var(--rose-vif) 50%, #cf4a79 100%); }
+
+/* Propositions : rouge du mot « Humanistes », à peine plus sombre en bas */
+.section--programme { background: linear-gradient(180deg, var(--rouge-titre) 0%, #880e22 100%); }
+.section--programme .tuiles { background: rgba(255, 255, 255, 0.16); border-color: rgba(255, 255, 255, 0.16); }
+.section--programme .tuile { background: rgba(20, 13, 18, 0.22); }
+.section--programme .tuile:hover { background: rgba(20, 13, 18, 0.38); }
+.section--programme .tuile p { color: #f3dde3; }
+
+/* ---------- Qui sommes-nous : titre puis trois blocs ---------- */
+.section--qui h2 { margin-bottom: 0; }
+.section--qui .qui__blocs { margin-top: clamp(1.75rem, 3.5vw, 2.5rem); }
+
+/* ---------- Nos valeurs : titre et phrase ---------- */
+.section--valeurs h2 { color: var(--noir); margin-bottom: 0; }
+.phrase-valeurs {
+  margin: clamp(2rem, 4vw, 3rem) auto clamp(2.5rem, 5vw, 3.5rem);
+  padding: clamp(1.75rem, 3.5vw, 2.5rem) 0;
+  max-width: 30ch;
+  text-align: center;
+  font-family: var(--police-texte);
+  font-style: italic;
+  font-weight: 600;
+  font-size: clamp(1.9rem, 4.2vw, 3.3rem);
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--noir);
+  border-top: 2px solid var(--noir);
+  border-bottom: 2px solid var(--noir);
+}
+.phrase-valeurs::before { content: "« "; color: var(--rouge-titre); }
+.phrase-valeurs::after { content: " »"; color: var(--rouge-titre); }
+
+/* ---------- Espace républicain : drapeau et étoiles ---------- */
+.embleme { width: 150px; height: 150px; margin: 0 auto 1.75rem; }
