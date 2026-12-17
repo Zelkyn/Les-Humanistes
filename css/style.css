@@ -644,3 +644,25 @@ p { margin: 0 0 1em; }
 
 /* Fiches Liberté, Égalité, Solidarité : rose pâle bien visible */
 .section--valeurs .trio__carte { background: #f4becf; }
+
+/* ---------- Qui sommes-nous : texte ---------- */
+
+.qui__intro p { color: var(--encre); }
+.qui__intro .chapo { font-size: clamp(1.2rem, 2.1vw, 1.4rem); }
+.qui__blocs {
+  display: grid; gap: 2rem clamp(1.5rem, 4vw, 3rem);
+  grid-template-columns: 1fr;
+  margin-top: clamp(2.5rem, 5vw, 4rem);
+  padding-top: clamp(2rem, 4vw, 3rem);
+  border-top: 2px solid var(--encre);
+}
+@media (min-width: 900px) { .qui__blocs { grid-template-columns: repeat(3, 1fr); } }
+.qui__blocs h3 { font-size: clamp(1.3rem, 2vw, 1.5rem); margin-bottom: 0.75rem; }
+.qui__blocs p { font-size: 1.05rem; color: var(--encre); }
+.qui__fin {
+  margin: clamp(2rem, 4vw, 3rem) 0 0;
+  font-size: clamp(1.1rem, 1.8vw, 1.25rem);
+  font-style: italic;
+  max-width: 60ch;
+}
+sup { line-height: 0; font-size: 0.7em; }
