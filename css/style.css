@@ -875,3 +875,8 @@ button.trio__carte {
 
 /* Sans phrase sous la devise */
 .republique .devise { margin-bottom: 0; }
+
+/* Fiches des valeurs : titres alignés en haut, résumé lisible sur la fiche ouverte */
+.section--valeurs button.trio__carte { grid-template-rows: auto auto 1fr; align-content: start; }
+.section--valeurs .trio__titre { align-self: start; margin-bottom: 0.4rem; }
+.section--valeurs .trio__carte[aria-expanded="true"] .trio__resume { color: #e6d3db; }
