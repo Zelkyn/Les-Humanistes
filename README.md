@@ -26,7 +26,7 @@ assets/        Logo et icônes d'onglet
 - Polices : Anton (grands titres), Bricolage Grotesque (sous-titres et
   interface), Source Serif 4 (texte).
 - Les **symboles républicains et européens** (drapeau français entouré des
-  douze étoiles de l'Union européenne, « Liberté, Égalité, Solidarité ») ont
+  douze étoiles de l'Union européenne, « Liberté, Égalité, Fraternité ») ont
   leur propre section. Ils ne sont jamais mélangés à
   l'identité des Humanistes.
 - **Anonymat :** le site ne contient aucune photo, aucun nom ni aucun

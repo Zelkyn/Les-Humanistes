@@ -712,7 +712,7 @@ sup { line-height: 0; font-size: 0.7em; }
 .phrase-valeurs::after { content: " »"; color: var(--rouge-titre); }
 
 /* ---------- Espace républicain : drapeau et étoiles ---------- */
-.embleme { width: 150px; height: 150px; margin: 0 auto 1.75rem; }
+.embleme { width: clamp(200px, 22vw, 240px); height: auto; aspect-ratio: 1; margin: 0 auto 2rem; }
 
 /* =========================================================
    Site sur une seule page
@@ -872,3 +872,6 @@ button.trio__carte {
   .republique .devise span:nth-child(2)::before,
   .republique .devise span:nth-child(2)::after { content: none; }
 }
+
+/* Sans phrase sous la devise */
+.republique .devise { margin-bottom: 0; }
